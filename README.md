@@ -43,13 +43,12 @@ Environmental conditions are represented using drought information from the U.S.
 - More info: [U.S. Drought Monitor](https://droughtmonitor.unl.edu/)
 
 ## Project Structure
-´´´bash
+
 wildfire-analysis-us/
-├── Data/          # Raw population and drought dataset
-├── Notebooks/     # Jupyter notebooks for data preparation and data visualization
-├── Report         # Figures of Power BI Dashboard and written report of project
+├── data/       # Raw population and drought datasets
+├── notebooks/  # Jupyter notebooks for data preparation and visualization
+├── report/     # Figures from Power BI dashboard and written project report
 └── README.md
-´´´
 
 ## Methodology
 
