@@ -44,11 +44,11 @@ Environmental conditions are represented using drought information from the U.S.
 
 ## Project Structure
 
-wildfire-analysis-us/
-├── data/       # Raw population and drought datasets
-├── notebooks/  # Jupyter notebooks for data preparation and visualization
-├── report/     # Figures from Power BI dashboard and written project report
-└── README.md
+- `wildfire-analysis-us/`
+  - `data/` — Raw population and drought datasets
+  - `notebooks/` — Jupyter notebooks for data preparation and visualization
+  - `report/` — Figures from Power BI dashboard and written project report
+  - `README.md`
 
 ## Methodology
 
