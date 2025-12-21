@@ -17,7 +17,7 @@ decision-making related to wildfire risk, prevention, and impact assessment.
 
 This project integrates multiple publicly available datasets to analyze wildfire activity
 in the United States from temporal, spatial, demographic, and environmental perspectives.
-Raw data files are stored in the `data/` directory; large source files must be downloaded separately.
+Raw data files are stored in the `Data/` directory; large source files must be downloaded separately.
 
 ### Wildfire Data
 
@@ -42,19 +42,14 @@ Environmental conditions are represented using drought information from the U.S.
 - Produced collaboratively by USDA, NOAA, and the National Drought Mitigation Center
 - More info: [U.S. Drought Monitor](https://droughtmonitor.unl.edu/)
 
-### Accessibility and Licensing
-
-All datasets are freely accessible to the public.  
-Wildfire, population, and drought data originate from government agencies or public domain resources.  
-This repository does not claim ownership of the underlying data.
-
 ## Project Structure
-
+´´´bash
 wildfire-analysis-us/
 ├── Data/          # Raw population and drought dataset
 ├── Notebooks/     # Jupyter notebooks for data preparation and data visualization
 ├── Report         # Figures of Power BI Dashboard and written report of project
 └── README.md
+´´´
 
 ## Methodology
 
@@ -83,13 +78,12 @@ The analysis followed a structured, end-to-end workflow to generate actionable i
    *(The Power BI file is maintained externally and not included in this repository.)*
 
 8. **Interpretation and Communication**  
-   Findings were summarized and communicated to decision-makers, including presentations to relevant committees.
+   Findings were summarized and communicated to decision-makers, including a presentation to a relevant committee.
 
 ## Tools & Libraries
 
-- Python: pandas, numpy, matplotlib, seaborn
-- Power BI: interactive dashboards
-- Git & GitHub: version control and project management
+- Python (3.10+): pandas, numpy, matplotlib, seaborn
+- Power BI: interactive dashboard
 
 ## Key Findings
 
@@ -100,10 +94,6 @@ The analysis followed a structured, end-to-end workflow to generate actionable i
 - **Population Relationships:** Population density shows generally weak correlations with wildfire activity. Lightning is the primary cause in rural areas, whereas human activity dominates in urban regions. Fires in cities tend to be easier to contain.
 - **Drought Relationships:** Spearman rank correlations across eight climate zones reveal that certain zones exhibit specific wildfire behavior patterns in relation to drought conditions.
 
-
-## Setup
-
-Python 3.10+
 
 ## Project Status
 
