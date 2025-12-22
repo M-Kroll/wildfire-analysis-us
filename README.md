@@ -1,4 +1,4 @@
-# wildfire-analysis-us
+# Analysis of Wildfires in the USA between 1992 and 2015
 This project analyzes nearly 2 million wildfire incidents in the U.S. (1992–2015), enriched with population and drought data, to explore causes, seasonal trends, and regional differences. It aims to identify key drivers of wildfires and provide visualizations that support data-driven decision-making.
 
 ![Power BI dashboard page 1 out of 4](assets/power_bi_dashboard.png)
