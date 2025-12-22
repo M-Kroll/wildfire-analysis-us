@@ -53,6 +53,7 @@ Environmental conditions are represented using drought information from the U.S.
   - `data/`      — Raw population and drought datasets
   - `notebooks/` — Jupyter notebooks for data preparation and visualization
   - `report/`    — Figures from Power BI dashboard and written project report
+  - `LICENSE`
   - `README.md`
 
 ## Methodology
