@@ -1,7 +1,7 @@
 # wildfire-analysis-us
-Analysis of nearly 2 million wildfire incidents in the U.S. (1992-2015), exploring causes, seasonal patterns, and regional variations. The project combines spatial, temporal, demographic, and environmental data to identify key drivers of wildfires, assess drought impact, and build data visualization tools.
+This project analyzes nearly 2 million wildfire incidents in the U.S. (1992–2015), enriched with population and drought data, to explore causes, seasonal trends, and regional differences. It aims to identify key drivers of wildfires and provide visualizations that support data-driven decision-making.
 
-![Power BI dashboard](assets/power_bi_dashboard.png)
+![Power BI dashboard page 1 out of 4](assets/power_bi_dashboard.png)
 
 *Overview of wildfire causes and and their individual patterns based on analyzed wildfire data.*
 
@@ -21,7 +21,7 @@ decision-making related to wildfire risk, prevention, and impact assessment.
 
 This project integrates multiple publicly available datasets to analyze wildfire activity
 in the United States from temporal, spatial, demographic, and environmental perspectives.
-Raw data files are stored in the `Data/` directory; large source files must be downloaded separately.
+Raw data files are stored in the `data/` directory; large source files must be downloaded separately.
 
 ### Wildfire Data
 
@@ -49,10 +49,10 @@ Environmental conditions are represented using drought information from the U.S.
 ## Project Structure
 
 - `wildfire-analysis-us/`
-  - `data/` — Raw population and drought datasets
+  - `assets/`    — Images for README (dashboard screenshots)
+  - `data/`      — Raw population and drought datasets
   - `notebooks/` — Jupyter notebooks for data preparation and visualization
-  - `report/` — Figures from Power BI dashboard and written project report
-  - `assets/` — Images for README (dashboard screenshots)
+  - `report/`    — Figures from Power BI dashboard and written project report
   - `README.md`
 
 ## Methodology
