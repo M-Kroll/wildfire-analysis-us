@@ -87,7 +87,7 @@ The analysis followed a structured, end-to-end workflow to generate actionable i
 
 ## Tools & Libraries
 
-- Python (3.10+): pandas, numpy, matplotlib, seaborn
+- Python (3.13): pandas, numpy, matplotlib, seaborn
 - Power BI: interactive dashboard
 
 ## Key Findings
