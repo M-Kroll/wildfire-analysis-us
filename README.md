@@ -1,6 +1,10 @@
 # wildfire-analysis-us
 Analysis of nearly 2 million wildfire incidents in the U.S. (1992-2015), exploring causes, seasonal patterns, and regional variations. The project combines spatial, temporal, demographic, and environmental data to identify key drivers of wildfires, assess drought impact, and build data visualization tools.
 
+![Power BI dashboard screenshot](assets/First page of Power BI dashboard.png)
+
+*Overview of wildfire causes and and their individual patterns based on analyzed wildfire data.*
+
 ## Objectives
 
 The overall goal of this project is to generate data-driven insights to support
@@ -48,6 +52,7 @@ Environmental conditions are represented using drought information from the U.S.
   - `data/` — Raw population and drought datasets
   - `notebooks/` — Jupyter notebooks for data preparation and visualization
   - `report/` — Figures from Power BI dashboard and written project report
+  - `assets/` — Images for README (dashboard screenshots)
   - `README.md`
 
 ## Methodology
@@ -91,7 +96,7 @@ The analysis followed a structured, end-to-end workflow to generate actionable i
 - **Geographic Patterns:** California and Alaska are the most affected states. Alaska contributes especially to large burned areas, while California experiences frequent but comparatively smaller fires.
 - **Causes of Wildfires:** Most fires are human-caused, with main drivers being arson and uncontrolled debris or vegetation burning. The most destructive fires are often triggered by natural causes such as lightning.
 - **Population Relationships:** Population density shows generally weak correlations with wildfire activity. Lightning is the primary cause in rural areas, whereas human activity dominates in urban regions. Fires in cities tend to be easier to contain.
-- **Drought Relationships:** Spearman rank correlations across eight climate zones reveal that certain zones exhibit specific wildfire behavior patterns in relation to drought conditions.
+- **Drought Relationships:** Spearman rank correlations across eleven climate zones reveal that certain zones exhibit specific wildfire behavior patterns in relation to drought conditions.
 
 
 ## Project Status
